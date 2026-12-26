@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Starsweeper | Your Site Name</title>
+    <script src="https://jsdelivr.net"></script>
+    <style>
+      body { margin: 0; background: #150c2a; color: white; font-family: sans-serif; }
+      nav { padding: 16px 24px; background: #0d071a; }
+      nav a { color: #b8a9e8; text-decoration: none; font-weight: bold; }
+      #game-container { display: flex; justify-content: center; padding: 30px 0; }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="../index.html">← Back to Main Site</a>
+    </nav>
+
+    <!-- The p5.js canvas will render inside this box -->
+    <div id="game-container"></div>
+
+    <script src="tileClass.js"></script>
+    <script src="boardClass.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

@@ -1,0 +1,131 @@
+ body {
+     color: GhostWhite;
+     background-color: #252245;
+     font-size: 30;
+     font: 20px Times New Roman;    
+ }
+p {
+    
+}
+ h1 {
+     color: GhostWhite;
+     background-color: GhostWhite;
+     font: bold 67px Times New Roman;
+     width: 300px;
+     text-align: center;
+     text-indent: 10px;
+     margin-left: 10px;
+     margin-right: 10px;
+  
+     
+ }
+.Div {
+     width: 300px;
+     padding: 50px GhostWhite;
+     margin: 20px;
+     font: 25px Times New Roman;
+     
+ }
+.Span {
+     
+     font: 25px Times New Roman;
+     padding: 20px;
+     margin: 20px;
+     border: 5px;
+}
+img {
+    height: 167px;
+    float: center;
+    border: 5px solid #1A1030;
+
+    }
+    
+.table {
+    background-color: GhostWhite;
+    width: 5000;
+
+    }
+#navbar {
+    list-style-type: none;
+    background-color: GhostWhite;
+    display: block;
+    width: 300px;
+    margin: 2;
+    padding: 2;
+    border: 1px solid
+    
+    
+}
+.navLI {
+    display: block;
+}
+nav ol li ul{
+    display:none;
+    position:absolute;
+    top: 100%;
+    padding: 0;
+    width: 60px;
+    padding-left: 3px;
+    padding-right: 3px;
+    background-color: GhostWhite;
+    border: 1px solid;
+}
+
+nav ol{
+    list-style-type: none;
+    margin: 2;
+    padding: 2;
+    background-color: GhostWhite;
+    border: 1px solid;
+    width: 300px;
+}
+nav ol ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: block;
+}
+nav li{
+    display: inline-block;
+    position: relative;
+}
+
+nav ol li:hover>ul{
+    display:block;
+}
+
+table{
+    background-color: #1A1030
+}
+    
+a:link{
+    color: #241E47;
+    background-color: transparent;
+    text-decoration: none;
+} 
+
+a:visited{
+    color:#483E87;
+    background-color: transparent;
+    text-decoration: none;
+    
+}
+
+a:active{
+    color:#9087C7;
+    background-color: transparent;
+    text-decoration: none;
+}
+
+
+a:hover{
+    color:#9087C7;
+    background-color: transparent;
+    text-decoration: none;
+}
+
+
+th, td{
+    padding: 10px;
+}
+
