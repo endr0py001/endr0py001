@@ -14,18 +14,17 @@ p {
      background-color: GhostWhite;
      color: rgb(62, 62, 117);
      font: bold 67px Times New Roman;
-     width: 300px;
+     width: width;
      text-align: center;
-     text-indent: 10px;
-     margin-left: 10px;
-     margin-right: 10px;
+     margin: 10px;
+     padding: 10px;
   
      
  }
 .Div {
      width: 300px;
      color:rgb(63, 59, 105);
-     margin: 20px;
+     margin: 10px;
      background-color: GhostWhite;
      font: 25px Times New Roman;
      
@@ -34,8 +33,8 @@ p {
      background-color: GhostWhite;
      font: 25px Times New Roman;
      color:rgb(63, 59, 105);
-     padding: 20px;
-     margin: 20px;
+     padding: 10px;
+     margin: 10px;
      
 }
 
@@ -61,17 +60,17 @@ img {
     list-style-type: none;
     color: rgb(72, 69, 127);
     display: flex;
-    width: 300px;
-    margin: 20px;
-    padding: 20px;
+    width: width;
+    margin: 10px;
+    padding: 10px;
 }
 
 .navLI {
     display: inline;
     color:#514983;
     background-color: GhostWhite;
-    margin: 20px;
-    padding: 20px;
+    margin: 10px;
+    padding: 10px;
 }
 nav ol li ul{
     display:inline-block;
@@ -87,8 +86,8 @@ nav ol li ul{
 
 nav ol{
     list-style-type: none;
-    margin: 20px;
-    padding: 20px;
+    margin: 10px;
+    padding: 10px;
     color:#423c6b;
     display:inline-block;
     background-color: ghostwhite;
@@ -103,8 +102,8 @@ nav ol ul{
 nav li{
     display: flex;
     position: relative;
-    margin: 20px;
-    padding: 20px;
+    margin: 10px;
+    padding: 10px;
 }
 
 nav ol li:hover>ul{
