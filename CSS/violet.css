@@ -59,12 +59,12 @@ img {
     padding: 20px;
 }
 .navLI {
-    display: inline-block;
+    display: inline;
     color:#514983;
     background-color: GhostWhite;
 }
 nav ol li ul{
-    display:inline-block;
+    display:inline;
     position:absolute;
     top: 100%;
     padding: 0;
@@ -80,7 +80,7 @@ nav ol{
     margin: 20px;
     padding: 20px;
     color:#423c6b;
-    display:inline-block;
+    display:inline;
     background-color: ghostwhite;
     width: 300px;
 }
@@ -88,15 +88,15 @@ nav ol ul{
     list-style-type: none;
     margin: 10px;
     padding: 10px;
-    display: inline-block;
+    display: inline;
 }
 nav li{
-    display: inline-block;
+    display: inline;
     position: relative;
 }
 
 nav ol li:hover>ul{
-    display:inline-block;
+    display:inline;
 }
 
 table{
