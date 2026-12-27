@@ -26,6 +26,7 @@ p {
      width: 300px;
      color:rgb(63, 59, 105);
      margin: 20px;
+     padding: 20px;
      background-color: GhostWhite;
      font: 25px Times New Roman;
      
@@ -41,19 +42,18 @@ p {
 img {
     height: 167px;
     float: center;
-
     }
     
 .table {
     background-color: GhostWhite;
     width: 5000;
-
     }
+
 #navbar {
     background-color: GhostWhite;
     list-style-type: none;
     color: rgb(72, 69, 127);
-    display: inline-block;
+    display: inline;
     width: 300px;
     margin: 20px;
     padding: 20px;
