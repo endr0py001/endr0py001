@@ -1,10 +1,10 @@
 // Starsweeper - p5.js port
 let playing, died, winState;
 let mainboard, realboard, states = {};
-let numCols, numRows, numMines, tileSize, flagCount;
+let numCols, numRows, numMines, tileSize, clickMode, flagCount;
 let difficulty, colsList, rowsList, sizeList, minesList;
 let leftBound, upperBound;
-let DEFAULT, CLEARED;
+let DEFAULT, CLEARED, FLAG, REVEAL;
 let c = 0, r = 0;
 let clearedCount = 0;
 
@@ -34,8 +34,9 @@ async function setup() {
   flagCount = 0;
   DEFAULT = "default";
   CLEARED = 0;
-  
-
+  REVEAL = 0;
+  FLAG = 1;
+  clickMode = REVEAL;
 
   let textureFiles = {
     0: "cleared-tile.png",
@@ -96,7 +97,9 @@ function draw() {
 
     mainboard.displayAll();
     tileHover();
+    modeIndication();
     flagDisplay();
+    instructionsDisplay();
     flagCountDisplay();
 
     if (winCondition()) {
@@ -154,7 +157,9 @@ function deathScreen() {
 }
 
 function keyPressed() {
-   if (key === 'r' || key === 'R') {
+  if (key === 'f' || key === 'F') {
+    clickMode = FLAG;
+  } else if (key === 'r' || key === 'R') {
     if (winState || died) {
       gameSetup();
     } else {
@@ -171,9 +176,9 @@ function keyPressed() {
 
 function mousePressed() {
   if (playing && !died && !winState) {
-    if (mouseButton.left && mainboard.tiles[c][r].state !== "flag") {
+    if (clickMode === REVEAL && mainboard.tiles[c][r].state !== "flag") {
       mainboard.cascade(c, r, realboard);
-    } else if (mouseButton.right) {
+    } else if (clickMode === FLAG) {
       if (mainboard.tiles[c][r].state === "default") {
         mainboard.tiles[c][r].flag();
         flagCount += 1;
@@ -192,7 +197,18 @@ function updateSelection() {
   r = constrain(mappedR, 0, numRows - 1);
 }
 
-
+function modeIndication() {
+  push();
+  noFill();
+  strokeWeight(10);
+  if (clickMode === REVEAL) {
+    stroke(51, 20, 136);
+  } else if (clickMode === FLAG) {
+    stroke(96, 14, 14);
+  }
+  rect(0, 0, width, height);
+  pop();
+}
 
 function tileHover() {
   // Fast, browser-friendly highlight overlay instead of pixel manipulation
@@ -214,6 +230,12 @@ function flagCountDisplay() {
   text("Remaining: " + (numMines - flagCount), width / 2 - 180, 40);
 }
 
+function instructionsDisplay() {
+  fill(255);
+  noStroke();
+  textSize(15);
+  text("F for Flag Mode, R for Reveal Mode", width / 2 + 80, 40);
+}
 
 function winCondition() {
   for (let col = 0; col < numCols; col++) {
