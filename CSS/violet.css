@@ -53,18 +53,18 @@ img {
     background-color: GhostWhite;
     list-style-type: none;
     color: rgb(72, 69, 127);
-    display: inline;
+    display: inline-block;
     width: 300px;
-    margin: 2;
-    padding: 2;
+    margin: 20px;
+    padding: 20px;
 }
 .navLI {
-    display: inline;
+    display: inline-block;
     color:#514983;
     background-color: GhostWhite;
 }
 nav ol li ul{
-    display:inline;
+    display:inline-block;
     position:absolute;
     top: 100%;
     padding: 0;
@@ -72,32 +72,31 @@ nav ol li ul{
     padding-left: 3px;
     padding-right: 3px;
     background-color: GhostWhite;
-    border: 1px solid;
     color: rgb(87, 87, 145);
 }
 
 nav ol{
     list-style-type: none;
-    margin: 2;
-    padding: 2;
+    margin: 20px;
+    padding: 20px;
     color:#423c6b;
+    display:inline-block;
     background-color: ghostwhite;
-    border: 1px solid;
     width: 300px;
 }
 nav ol ul{
     list-style-type: none;
-    margin: 0;
-    padding: 0;
-    display: inline;
+    margin: 10px;
+    padding: 10px;
+    display: inline-block;
 }
 nav li{
-    display: inline;
+    display: inline-block;
     position: relative;
 }
 
 nav ol li:hover>ul{
-    display:inline;
+    display:inline-block;
 }
 
 table{
