@@ -5,6 +5,9 @@
      font: 20px Times New Roman;    
  }
 p {
+    color: GhostWhite;
+    font-size:medium;
+    font: Times New Roman;
     
 }
  h1 {
@@ -21,7 +24,7 @@ p {
  }
 .Div {
      width: 300px;
-     padding: 50px GhostWhite;
+     padding: 20px GhostWhite;
      margin: 20px;
      font: 25px Times New Roman;
      
@@ -47,7 +50,7 @@ img {
     }
 #navbar {
     list-style-type: none;
-    background-color: GhostWhite;
+    background-color: rgb(40, 37, 88);
     display: block;
     width: 300px;
     margin: 2;
