@@ -67,7 +67,7 @@ img {
 }
 
 .navLI {
-    display: inline-block;
+    display: inline;
     color:#514983;
     background-color: GhostWhite;
     margin: 20px;
