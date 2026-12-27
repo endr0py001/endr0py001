@@ -65,10 +65,13 @@ img {
     margin: 20px;
     padding: 20px;
 }
+
 .navLI {
     display: inline-block;
     color:#514983;
     background-color: GhostWhite;
+    margin: 20px;
+    padding: 20px;
 }
 nav ol li ul{
     display:inline-block;
@@ -98,8 +101,10 @@ nav ol ul{
     display: inline-block;
 }
 nav li{
-    display: inline-block;
+    display: flex;
     position: relative;
+    margin: 20px;
+    padding: 20px;
 }
 
 nav ol li:hover>ul{
