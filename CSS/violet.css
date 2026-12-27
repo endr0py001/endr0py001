@@ -12,7 +12,7 @@ p {
 }
  h1 {
      color: GhostWhite;
-     background-color: GhostWhite;
+     background-color: rgb(62, 62, 117);
      font: bold 67px Times New Roman;
      width: 300px;
      text-align: center;
@@ -51,6 +51,7 @@ img {
 
     }
 #navbar {
+    color: GhostWhite;
     list-style-type: none;
     background-color: rgb(40, 37, 88);
     display: inline;
