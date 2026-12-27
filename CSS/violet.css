@@ -60,7 +60,7 @@ img {
     background-color: GhostWhite;
     list-style-type: none;
     color: rgb(72, 69, 127);
-    display: inline-block;
+    display: flex;
     width: 300px;
     margin: 20px;
     padding: 20px;
