@@ -24,14 +24,16 @@ p {
  }
 .Div {
      width: 300px;
-     padding: 20px GhostWhite;
+     background-color:rgb(63, 59, 105);
      margin: 20px;
+     color: GhostWhite;
      font: 25px Times New Roman;
      
  }
 .Span {
-     
+     color: GhostWhite;
      font: 25px Times New Roman;
+     background-color:rgb(63, 59, 105);
      padding: 20px;
      margin: 20px;
      border: 5px;
@@ -51,7 +53,7 @@ img {
 #navbar {
     list-style-type: none;
     background-color: rgb(40, 37, 88);
-    display: block;
+    display: inline;
     width: 300px;
     margin: 2;
     padding: 2;
@@ -60,7 +62,7 @@ img {
     
 }
 .navLI {
-    display: block;
+    display: inline;
 }
 nav ol li ul{
     display:none;
