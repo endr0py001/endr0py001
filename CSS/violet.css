@@ -8,11 +8,11 @@ p {
     color: GhostWhite;
     font-size:medium;
     font: Times New Roman;
-    
+    background-color: rgb(62, 62, 117);
 }
  h1 {
-     color: GhostWhite;
-     background-color: rgb(62, 62, 117);
+     background-color: GhostWhite;
+     color: rgb(62, 62, 117);
      font: bold 67px Times New Roman;
      width: 300px;
      text-align: center;
@@ -24,24 +24,23 @@ p {
  }
 .Div {
      width: 300px;
-     background-color:rgb(63, 59, 105);
+     color:rgb(63, 59, 105);
      margin: 20px;
-     color: GhostWhite;
+     background-color: GhostWhite;
      font: 25px Times New Roman;
      
  }
 .Span {
-     color: GhostWhite;
+     background-color: GhostWhite;
      font: 25px Times New Roman;
-     background-color:rgb(63, 59, 105);
+     color:rgb(63, 59, 105);
      padding: 20px;
      margin: 20px;
-     border: 5px;
+     
 }
 img {
     height: 167px;
     float: center;
-    border: 5px solid #1A1030;
 
     }
     
@@ -51,22 +50,21 @@ img {
 
     }
 #navbar {
-    color: GhostWhite;
+    background-color: GhostWhite;
     list-style-type: none;
-    background-color: rgb(40, 37, 88);
+    color: rgb(72, 69, 127);
     display: inline;
     width: 300px;
     margin: 2;
     padding: 2;
-    border: 1px solid
-    
-    
 }
 .navLI {
     display: inline;
+    color:#514983;
+    background-color: GhostWhite;
 }
 nav ol li ul{
-    display:none;
+    display:inline;
     position:absolute;
     top: 100%;
     padding: 0;
@@ -75,13 +73,15 @@ nav ol li ul{
     padding-right: 3px;
     background-color: GhostWhite;
     border: 1px solid;
+    color: rgb(87, 87, 145);
 }
 
 nav ol{
     list-style-type: none;
     margin: 2;
     padding: 2;
-    background-color: GhostWhite;
+    color:#423c6b;
+    background-color: ghostwhite;
     border: 1px solid;
     width: 300px;
 }
@@ -89,15 +89,15 @@ nav ol ul{
     list-style-type: none;
     margin: 0;
     padding: 0;
-    display: block;
+    display: inline;
 }
 nav li{
-    display: inline-block;
+    display: inline;
     position: relative;
 }
 
 nav ol li:hover>ul{
-    display:block;
+    display:inline;
 }
 
 table{
