@@ -26,7 +26,6 @@ p {
      width: 300px;
      color:rgb(63, 59, 105);
      margin: 20px;
-     padding: 20px;
      background-color: GhostWhite;
      font: 25px Times New Roman;
      
@@ -49,29 +48,30 @@ ul {
 img {
     height: 167px;
     float: center;
+
     }
     
 .table {
     background-color: GhostWhite;
     width: 5000;
-    }
 
+    }
 #navbar {
     background-color: GhostWhite;
     list-style-type: none;
     color: rgb(72, 69, 127);
-    display: inline;
+    display: inline-block;
     width: 300px;
     margin: 20px;
     padding: 20px;
 }
 .navLI {
-    display: inline;
+    display: inline-block;
     color:#514983;
     background-color: GhostWhite;
 }
 nav ol li ul{
-    display:inline;
+    display:inline-block;
     position:absolute;
     top: 100%;
     padding: 0;
@@ -87,7 +87,7 @@ nav ol{
     margin: 20px;
     padding: 20px;
     color:#423c6b;
-    display:inline;
+    display:inline-block;
     background-color: ghostwhite;
     width: 300px;
 }
@@ -95,15 +95,15 @@ nav ol ul{
     list-style-type: none;
     margin: 10px;
     padding: 10px;
-    display: inline;
+    display: inline-block;
 }
 nav li{
-    display: inline;
+    display: inline-block;
     position: relative;
 }
 
 nav ol li:hover>ul{
-    display:inline;
+    display:inline-block;
 }
 
 table{
